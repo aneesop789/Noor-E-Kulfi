@@ -2,7 +2,7 @@
 const M='https://static.wixstatic.com/media/0cfc2e_';
 const LOGO=M+'6737f3dafdb145f5bade6418625f743f~mv2.png';
 const NAV=[['index.html','Home'],['menu.html','Menu'],['about-us.html','About Us'],['our-impact.html','Our Impact'],['contact-us.html','Contact Us'],['cart.html','Cart (<span class="cartN">0</span>)']];
-const SOCIAL=[['Facebook','facebook.com'],['Instagram','instagram.com'],['YouTube','youtube.com'],['X','x.com'],['LinkedIn','linkedin.com'],['TikTok','tiktok.com']];
+const SOCIAL=[['Facebook','facebook.com/share/1KCG4TMp2c/?mibextid=wwXIfr'],['Instagram','instagram.com/noor.e.kulfi?gwpx=NWx6bmQ4YmJzbmJo'],['YouTube','youtube.com/@NOOR-E-KULFI'],['LinkedIn','linkedin.com/company/noor-e-kulfi/']];
 const PRODUCTS=[
  {id:'saffron-kashmiri-kulfi',name:'Saffron Kashmiri Kulfi',price:64,img:M+'d81331b8a0274f73865743c21830ada6~mv2.jpg',desc:'Luxuriously creamy kulfi infused with aromatic saffron and finished with premium dry fruits.'},
  {id:'pista-kulfi',name:'Pista Kulfi',price:59,img:M+'356f3ab45c544165adb8cd5548423718~mv2.jpg',desc:'Creamy pistachio kulfi with a rich nutty finish.'},
