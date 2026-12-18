@@ -23,13 +23,21 @@ nav a{font-weight:400;font-size:.95rem}
 nav a:hover,nav a.on{color:var(--clay)}
 .burger{display:none;background:none;border:0;font-size:1.8rem;cursor:pointer;color:var(--ink)}
 /* hero */
-.hero{position:relative;min-height:84vh;display:grid;place-items:center;text-align:center;color:var(--white);
-background:linear-gradient(rgba(40,18,8,.55),rgba(40,18,8,.65)),url(https://static.wixstatic.com/media/0cfc2e_46b4a1ba2aed4092b91dae9a9a89333f~mv2.jpg) center/cover}
+.hero{position:relative;min-height:84vh;display:grid;align-items:center;color:var(--white);overflow:hidden;background:var(--ink)}
+.slides{position:absolute;inset:0}
+.slides div{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;animation:slide 24s infinite}
+.slides div:nth-child(2){animation-delay:6s}
+.slides div:nth-child(3){animation-delay:12s}
+.slides div:nth-child(4){animation-delay:18s}
+@keyframes slide{0%{opacity:0}4%{opacity:1}25%{opacity:1}29%{opacity:0}100%{opacity:0}}
+.hero .wrap{position:relative;width:100%;display:flex;justify-content:flex-end}
+.hero-panel{max-width:520px;padding:40px;border-radius:8px;text-align:left;background:rgba(40,18,8,.62);backdrop-filter:blur(4px)}
 .hero .tag{letter-spacing:.2em;font-size:.8rem;color:var(--saffron);margin-bottom:1rem}
-.hero h1{font-size:clamp(3.2rem,9vw,6.5rem);letter-spacing:.04em}
+.hero h1{font-size:clamp(2.6rem,6vw,4.5rem);letter-spacing:.04em}
 .hero h5{font-family:var(--serif);font-size:clamp(1.3rem,3vw,1.9rem);font-weight:500;margin:1rem 0}
-.hero p{max-width:560px;margin:0 auto 2rem}
-.hero .btn{margin:6px;border-color:var(--saffron);color:var(--white)}
+.hero p{margin:0 0 2rem}
+.hero .btn{margin:6px 12px 6px 0;border-color:var(--saffron);color:var(--white)}
+@media(prefers-reduced-motion:reduce){.slides div{animation:none}.slides div:first-child{opacity:1}}
 /* story */
 .split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
 .split img{border-radius:6px}
@@ -79,6 +87,7 @@ footer img{height:64px;margin:0 auto 16px}
  nav ul{display:none;position:absolute;top:76px;left:0;right:0;background:var(--cream);flex-direction:column;padding:20px;border-bottom:1px solid var(--sand)}
  nav ul.open{display:flex}
  section{padding:56px 0}
+ .hero-panel{max-width:none;padding:28px}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 /* inner pages */
