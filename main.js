@@ -1,6 +1,7 @@
 (function(){
 const M='https://static.wixstatic.com/media/0cfc2e_';
 const LOGO='images/logo.jpeg';
+document.head.insertAdjacentHTML('beforeend',`<link rel="icon" href="${LOGO}">`);
 const NAV=[['index.html','Home'],['menu.html','Menu'],['about-us.html','About Us'],['our-impact.html','Our Impact'],['contact-us.html','Contact Us'],['cart.html','Cart (<span class="cartN">0</span>)']];
 const SOCIAL=[['Facebook','facebook.com/share/1KCG4TMp2c/?mibextid=wwXIfr'],['Instagram','instagram.com/noor.e.kulfi?gwpx=NWx6bmQ4YmJzbmJo'],['YouTube','youtube.com/@NOOR-E-KULFI'],['LinkedIn','linkedin.com/company/noor-e-kulfi/']];
 const PRODUCTS=[
